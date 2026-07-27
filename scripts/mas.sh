@@ -37,3 +37,6 @@ mas install 904280696
 
 # Tot
 mas install 1491071483
+
+# Pages
+mas install 361309726
