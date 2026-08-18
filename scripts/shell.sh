@@ -85,6 +85,12 @@ if [ -z "$CI" ]; then
   mise current
 fi
 
+# Create ~/.work.zsh if missing so .zshrc can source it
+if [ ! -f "$HOME/.work.zsh" ]; then
+  touch "$HOME/.work.zsh"
+  echo "✅ Created empty ~/.work.zsh for work-specific environment setup"
+fi
+
 # Notify if .extra file is missing
 if [ ! -f "$HOME/.extra" ]; then
   echo "==> ℹ️ Optionally create ~/.extra file to store e.g. non-repo environment variables"

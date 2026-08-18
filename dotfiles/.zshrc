@@ -58,7 +58,7 @@ eval "$(starship init zsh)"
 
 export CODEX_HOME="$HOME/.codex"
 # Work environment switcher
-source /Users/andres/.work.zsh
+[[ -f $HOME/.work.zsh ]] && source "$HOME/.work.zsh"
 
 
 export EDITOR="code"
