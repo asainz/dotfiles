@@ -22,6 +22,21 @@ My macOS setup.
 
 5. Complete [manual steps](#manual-steps)
 
+### Sync fonts
+
+The `assets/Dank Mono` and `assets/DankMono Nerd Font` directories contain the fonts.
+Setup copies them to `~/Library/Fonts`.
+
+After the font files and script are committed and pushed, run these commands
+from this repository on each Mac:
+
+```sh
+git pull
+sh scripts/fonts.sh
+```
+
+Run the script again after font changes. Restart apps to load the updated fonts.
+
 ### Manual Steps
 
 1. Modify macOS settings

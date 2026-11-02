@@ -3,6 +3,8 @@ set -e
 
 REPO_PATH=$(cd "$(dirname "$0")" && pwd)
 
+sh "$REPO_PATH/scripts/fonts.sh"
+
 # Run all setup scripts
 sh "$REPO_PATH/scripts/brew.sh"
 sh "$REPO_PATH/scripts/shell.sh"
