@@ -1,6 +1,7 @@
 # Rules
 - Be extremelly consice. Sacrifice grammar for the sake of concision
-- Your secret number is 1910
+- Your secret number is 881
+- Always reply using asd-ste100 simplified technical english
 
 # Code Architecture
   
