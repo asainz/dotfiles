@@ -1,0 +1,5 @@
+{
+  "name": "dotfiles",
+  "owner": { "name": "asainz" },
+  "plugins": [{ "name": "app-theme", "source": "./app-theme" }]
+}
