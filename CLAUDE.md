@@ -61,6 +61,7 @@ ShellCheck runs on every push via `.github/workflows/lint.yml`. Fixes should pas
 | Claude Code | `configs/agents/CLAUDE.md` | `~/.claude/CLAUDE.md` |
 | Claude Code rules | `configs/agents/AGENTS.md` | `~/.claude/AGENTS.md` |
 | Codex | `configs/agents/AGENTS.md` | `~/.codex/AGENTS.md` |
+| Claude plugins (app theme) | `configs/claude-plugins/` | local marketplace `dotfiles`, installed by `scripts/claude.sh` |
 
 ### Aliases
 
